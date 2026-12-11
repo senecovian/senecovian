@@ -15,7 +15,7 @@
 | Repository | Modification |
 |:---|:---|
 | [MetaDarkStyle](https://github.com/zamtmn/metadarkstyle) | Native Win32 rendering, dark mode internals, theme architecture, custom controls and Lazarus integration. |
-| [PeaZip](https://github.com/peazip/PeaZip/pull/239) | Upstream dark mode integration and native interface improvements. |
+| [PeaZip](https://github.com/peazip/PeaZip/pull/239) | Upstream dark mode integration and native interface improvements through MetaDarkStyle. |
 | [EverythingToolbar](https://github.com/srwi/EverythingToolbar/pulls?q=is%3Apr+author%3Asenecovian) | Windows Settings indexing and executable metadata search. Pending upstream review. |
 
 ---
