@@ -8,6 +8,12 @@
 
 ---
 
+### About me
+
+I studied Computer Science. This account is less a professional portfolio than a public workshop. I use it as a place to indulge my curiosity, explore ideas, experiment with software, and increasingly, see what becomes possible with AI.
+
+Most of my more substantial work is carried out under my real name and remains private or closed source. What finds its way here is largely the product of personal curiosity, intellectual recreation, and the occasional desire to improve something that already exists.
+
 ### Upstream
 
 > Leaving fingerprints in other people's code.
