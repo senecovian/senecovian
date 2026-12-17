@@ -25,7 +25,7 @@ Most of my more substantial work is carried out under my real name and remains p
 
 ---
 
-<details open>
+<details>
 <summary><h3>Thoughts on the AI Slopapocalypse</h3></summary>
 
 > *I find myself unusually optimistic about what others have come to call the AI slopapocalypse.*
