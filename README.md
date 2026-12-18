@@ -18,11 +18,39 @@ Most of my more substantial work is carried out under my real name and remains p
 
 > Things I am bringing into existence.
 
-| Project | Description |
-|:---|:---|
-| [LazDark](https://github.com/senecovian/LazDark) | Native, Fluent-inspired dark mode for the Lazarus IDE and LCL applications on Windows. Modernizing the appearance of established software without sacrificing its native character. |
-| [RadRust](https://github.com/senecovian/RadRust) | Bringing the classical rapid application development workflow of Delphi and Lazarus to Rust through visual form design and a portable component model. |
-| [Greek Dev Kit](https://github.com/senecovian/greek-dev-kit) | A comprehensive TypeScript toolkit for the Greek software ecosystem, encompassing local conventions, linguistic utilities, financial calculations, administrative identifiers, and public service integrations. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/senecovian/LazDark">
+        <img src="https://raw.githubusercontent.com/senecovian/LazDark/main/docs/showcase.png" width="100%" alt="LazDark showcase" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/senecovian/RadRust">
+        <img src="https://raw.githubusercontent.com/senecovian/RadRust/main/docs/ide-wip.png" width="100%" alt="RadRust IDE" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3><a href="https://github.com/senecovian/LazDark">LazDark</a></h3>
+      <p>Native, Fluent-inspired dark mode for the Lazarus IDE and LCL applications on Windows. Modernizing established software without sacrificing its native character.</p>
+      <sub>Object Pascal · Windows</sub>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/senecovian/RadRust">RadRust</a></h3>
+      <p>A standalone, cross-platform RAD IDE for Rust, inspired by Delphi and Lazarus, with visual form design, a native widgetset library and a standalone CLI.</p>
+      <sub>Rust · Windows, Linux, macOS · In development</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/senecovian/greek-dev-kit">Greek Dev Kit</a></h3>
+      <p>A TypeScript toolkit for the Greek software ecosystem, encompassing local conventions, linguistic utilities, financial calculations, administrative identifiers and public service integrations.</p>
+      <sub>TypeScript · Browser, Node.js</sub>
+    </td>
+  </tr>
+</table>
 
 ### Upstream
 
