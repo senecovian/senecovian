@@ -14,6 +14,16 @@ I studied Computer Science. This account is less a professional portfolio than a
 
 Most of my more substantial work is carried out under my real name and remains private or closed source. What finds its way here is largely the product of personal curiosity, intellectual recreation, and the occasional desire to improve something that already exists.
 
+### Current projects
+
+> Things I am bringing into existence.
+
+| Project | Description |
+|:---|:---|
+| [LazDark](https://github.com/senecovian/LazDark) | Native, Fluent-inspired dark mode for the Lazarus IDE and LCL applications on Windows. Modernizing the appearance of established software without sacrificing its native character. |
+| [RadRust](https://github.com/senecovian/RadRust) | Bringing the classical rapid application development workflow of Delphi and Lazarus to Rust through visual form design and a portable component model. |
+| [Greek Dev Kit](https://github.com/senecovian/greek-dev-kit) | A comprehensive TypeScript toolkit for the Greek software ecosystem, encompassing local conventions, linguistic utilities, financial calculations, administrative identifiers, and public service integrations. |
+
 ### Upstream
 
 > Leaving fingerprints in other people's code.
